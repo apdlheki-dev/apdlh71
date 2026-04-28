@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصة ترجمة PDF PRO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🚀 ترجمة PDF (نسخة سريعة)</h1>
+
+<div class="card">
+  <input type="file" id="fileInput" accept=".pdf">
+</div>
+
+<div class="card">
+  <select id="language">
+    <option value="ar">العربية</option>
+    <option value="en">English</option>
+    <option value="fr">French</option>
+  </select>
+</div>
+
+<div class="card">
+  <button onclick="translatePDF()">ابدأ الترجمة</button>
+</div>
+
+<p id="status"></p>
+
+<a id="download" style="display:none;" download="translated.pdf">
+<button>تحميل الملف</button>
+</a>
+
+<footer>تم اعداده بواسطة عبدالله علي</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
